@@ -13,6 +13,8 @@ from web3 import Web3
 try:
     import psycopg
     from psycopg.rows import dict_row
+import utils.transport
+import utils.session
 except Exception:  # noqa: BLE001
     psycopg = None
     dict_row = None
